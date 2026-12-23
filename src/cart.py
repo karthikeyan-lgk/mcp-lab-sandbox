@@ -1,5 +1,5 @@
 def line_total(price, qty):
-    return round(price * qty, 1)
+    return round(price * qty, 2)
 
 
 def cart_total(lines):
